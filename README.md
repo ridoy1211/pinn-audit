@@ -147,9 +147,6 @@ The earlier finite-difference code remains available for its original tasks.
 
 ## Authorship and assistance
 
-AI tools assisted with developing and debugging the Python code and with
-drafting and revising the integrated manuscript. Numerical calculations were
-performed by Python scripts. The integrated manuscript contains the current
-assistance disclosure.
+I led the study from start to finish, wrote the manuscript, and provided the citations. AI tools assisted with developing and debugging the Python code. I ran the numerical calculations using Python scripts.
 
 Licensed under the [MIT License](LICENSE).
